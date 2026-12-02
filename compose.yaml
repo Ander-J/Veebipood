@@ -1,0 +1,9 @@
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: askend
+      POSTGRES_USER: askend
+      POSTGRES_PASSWORD: askend
+    ports:
+      - "5432:5432"
